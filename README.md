@@ -1,6 +1,3 @@
-# Final Article
-
-
 
 # Silent Subliminals Gesundheit: Wie du dein Unterbewusstsein für mehr Vitalität programmierst – Was steckt dahinter, wie wendet man sie an, welche Produkte gibt es und lohnt sich der Kauf wirklich?
 
